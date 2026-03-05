@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Brewed — Café</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Lora:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ── NAVIGATION ── -->
+  <nav>
+    <div class="nav-logo">Brew<span>ed</span></div>
+    <ul class="nav-links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">Our Story</a></li>
+      <li><a href="#visit">Visit Us</a></li>
+      <li><a href="#visit" class="nav-cta">Reserve a Table</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-left">
+      <div class="hero-eyebrow">Est. 2018 · Artisan Coffee</div>
+      <h1>Where every<br>cup tells a<br><em>story.</em></h1>
+      <p class="hero-desc">Handcrafted drinks, warm corners, and the smell of something good always in the air. Come as you are.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn-primary">Explore the Menu</a>
+        <a href="#visit" class="btn-ghost">Find us <span>→</span></a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num">12+</div>
+          <div class="stat-label">Signature drinks</div>
+        </div>
+        <div>
+          <div class="stat-num">4.9★</div>
+          <div class="stat-label">Average rating</div>
+        </div>
+        <div>
+          <div class="stat-num">7yrs</div>
+          <div class="stat-label">Serving the city</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <!-- fig1.jpg: warm café interior / coffee cup atmosphere -->
+      <img src="fig1.jpg" alt="Brewed café atmosphere" class="hero-img"/>
+      <div class="hero-badge">
+        <div class="badge-top">Open Now</div>
+        <div class="badge-sub">Until 10 PM tonight</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MARQUEE ── -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Single Origin Espresso</span><span class="dot">·</span>
+      <span>Cold Brew &amp; Nitro</span><span class="dot">·</span>
+      <span>Seasonal Specials</span><span class="dot">·</span>
+      <span>Fresh-Baked Pastries</span><span class="dot">·</span>
+      <span>Free Wi-Fi</span><span class="dot">·</span>
+      <span>Dog Friendly</span><span class="dot">·</span>
+      <span>Plant-Based Options</span><span class="dot">·</span>
+      <span>Single Origin Espresso</span><span class="dot">·</span>
+      <span>Cold Brew &amp; Nitro</span><span class="dot">·</span>
+      <span>Seasonal Specials</span><span class="dot">·</span>
+      <span>Fresh-Baked Pastries</span><span class="dot">·</span>
+      <span>Free Wi-Fi</span><span class="dot">·</span>
+      <span>Dog Friendly</span><span class="dot">·</span>
+      <span>Plant-Based Options</span><span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- ── MENU ── -->
+  <section class="menu" id="menu">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-eyebrow">What we serve</div>
+        <h2 class="section-title">Our <em>Menu</em></h2>
+      </div>
+    </div>
+
+    <div class="menu-tabs reveal">
+      <button class="tab-btn active" onclick="switchTab('coffee', this)">☕ Coffee</button>
+      <button class="tab-btn" onclick="switchTab('food', this)">🥐 Food</button>
+      <button class="tab-btn" onclick="switchTab('cold', this)">🧊 Cold Drinks</button>
+    </div>
+
+    <!-- Coffee Tab -->
+    <div class="menu-panel active" id="tab-coffee">
+      <div class="menu-card">
+        <!-- fig2.jpg: espresso close-up -->
+        <img src="fig2.jpg" alt="House Espresso" class="menu-card-img"/>
+        <div class="menu-card-body">
+          <div class="menu-card-name">House Espresso</div>
+          <div class="menu-card-desc">Bold, smooth, and roasted in-house. The soul of everything we make.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">₹180</div>
+            <div class="menu-card-tag">Bestseller</div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-emoji">🥛</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Oat Flat White</div>
+          <div class="menu-card-desc">Velvety oat milk, double ristretto, silky microfoam art on top.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">₹260</div>
+            <div class="menu-card-tag">Popular</div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-emoji">🍂</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Autumn Latte</div>
+          <div class="menu-card-desc">Pumpkin spice, cinnamon bark, steamed whole milk. Limited seasonal.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">₹320</div>
+            <div class="menu-card-tag">Seasonal</div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-emoji">🍫</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Dark Mocha</div>
+          <div class="menu-card-desc">70% dark chocolate, fresh espresso, topped with cocoa dust.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">₹290</div>
+            <div class="menu-card-tag">Rich</div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-emoji">🌿</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Matcha Cortado</div>
+          <div class="menu-card-desc">Ceremonial grade matcha meets a single shot of espresso.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">₹310</div>
+            <div class="menu-card-tag">New</div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-emoji">☁️</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Dalgona Cloud</div>
+          <div class="menu-card-desc">Whipped coffee foam over chilled milk. Light, airy, addictive.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">₹275</div>
+            <div class="menu-card-tag">Fan fav</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Food Tab -->
+    <div class="menu-panel" id="tab-food">
+      <div class="menu-card">
+        <!-- fig3.jpg: croissant / pastry -->
+        <img src="fig3.jpg" alt="Butter Croissant" class="menu-card-img"/>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Butter Croissant</div>
+          <div class="menu-card-desc">Flaky, golden, baked fresh every morning at 6 AM.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">₹140</div>
+            <div class="menu-card-tag">Fresh daily</div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-emoji">🍞</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Avocado Toast</div>
+          <div class="menu-card-desc">Sourdough, smashed avo, chilli flakes, a squeeze of lemon.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">₹320</div>
+            <div class="menu-card-tag">Brunch</div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-emoji">🍰</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Basque Cheesecake</div>
+          <div class="menu-card-desc">Burnt edges, creamy centre, made in small batches every other day.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">₹240</div>
+            <div class="menu-card-tag">Homemade</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cold Drinks Tab -->
+    <div class="menu-panel" id="tab-cold">
+      <div class="menu-card">
+        <!-- fig4.jpg: cold brew / iced drink -->
+        <img src="fig4.jpg" alt="Nitro Cold Brew" class="menu-card-img"/>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Nitro Cold Brew</div>
+          <div class="menu-card-desc">24-hour steep, nitrogen-infused. Smooth enough to drink straight.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">₹299</div>
+            <div class="menu-card-tag">Signature</div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-emoji">🍋</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Iced Lemon Tonic</div>
+          <div class="menu-card-desc">Espresso over tonic water and fresh lemon. Polarising, addictive.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">₹250</div>
+            <div class="menu-card-tag">Summer hit</div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-emoji">🍓</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Berry Cold Brew</div>
+          <div class="menu-card-desc">Cold brew swirled with mixed berry syrup and a splash of cream.</div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">₹280</div>
+            <div class="menu-card-tag">Sweet</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="about" id="about">
+    <div class="reveal">
+      <div class="about-eyebrow">Our story</div>
+      <h2>Small café.<br><em>Big soul.</em></h2>
+      <p>Brewed started with a secondhand espresso machine, a rented corner space, and one very stubborn belief — that a great cup of coffee can genuinely change your morning.</p>
+      <p>We source our beans directly from farms in Coorg, Chikmagalur, and select estates in Ethiopia. Every roast is done in-house, every drink made by hand.</p>
+      <div class="about-features">
+        <div class="about-feature">
+          <div class="feature-icon">🌱</div>
+          <div class="feature-text">
+            <strong>Direct Trade Beans</strong>
+            <span>Sourced from farms we've actually visited</span>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="feature-icon">🔥</div>
+          <div class="feature-text">
+            <strong>In-House Roasting</strong>
+            <span>Small batch, roasted weekly for peak freshness</span>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="feature-icon">♻️</div>
+          <div class="feature-text">
+            <strong>Zero Waste Kitchen</strong>
+            <span>Compostable packaging, reusable cup discounts</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-visual reveal">
+      <div class="about-card-float top">
+        <div class="float-emoji">⭐</div>
+        <div class="float-text">
+          <strong>4.9 / 5.0</strong>
+          <span>2,400+ reviews</span>
+        </div>
+      </div>
+      <!-- fig5.jpg: café interior / cozy corner -->
+      <img src="fig5.jpg" alt="Inside Brewed café" class="about-main-img"/>
+      <div class="about-card-float bottom">
+        <div class="float-emoji">📍</div>
+        <div class="float-text">
+          <strong>Hauz Khas, Delhi</strong>
+          <span>Open since 2018</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── VISIT ── -->
+  <section class="visit" id="visit">
+    <div class="reveal">
+      <div class="section-eyebrow">Plan your visit</div>
+      <h2 class="section-title">Come say <em>hello.</em></h2>
+      <div class="hours-list">
+        <div class="hours-row">
+          <span class="hours-day">Monday – Friday</span>
+          <span class="hours-time">7:30 AM – 10:00 PM</span>
+        </div>
+        <div class="hours-row">
+          <span class="hours-day">Saturday</span>
+          <span class="hours-time today">8:00 AM – 11:00 PM</span>
+        </div>
+        <div class="hours-row">
+          <span class="hours-day">Sunday</span>
+          <span class="hours-time">9:00 AM – 9:00 PM</span>
+        </div>
+        <div class="hours-row">
+          <span class="hours-day">Public Holidays</span>
+          <span class="hours-time">10:00 AM – 8:00 PM</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <div class="map-box">
+        <div class="map-visual">
+          <div class="map-pin">📍</div>
+        </div>
+        <div class="map-info">
+          <strong>Brewed Café</strong>
+          <p>12, Hauz Khas Village, New Delhi – 110016<br>Near the deer park entrance · Free parking nearby</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-logo">Brew<span>ed</span></div>
+    <div class="footer-copy">© 2025 Brewed. Made with ☕ in Delhi.</div>
+    <div class="footer-links">
+      <a href="#">Instagram</a>
+      <a href="#">Zomato</a>
+      <a href="#">Contact</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
